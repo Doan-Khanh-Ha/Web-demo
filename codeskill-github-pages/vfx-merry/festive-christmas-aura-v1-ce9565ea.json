@@ -1,0 +1,1465 @@
+{
+  "frames": [
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 0",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 1",
+      "frame": {
+        "x": 112,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 2",
+      "frame": {
+        "x": 224,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 3",
+      "frame": {
+        "x": 336,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 4",
+      "frame": {
+        "x": 448,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 5",
+      "frame": {
+        "x": 560,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 6",
+      "frame": {
+        "x": 672,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 7",
+      "frame": {
+        "x": 784,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 8",
+      "frame": {
+        "x": 0,
+        "y": 96,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 9",
+      "frame": {
+        "x": 112,
+        "y": 96,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 10",
+      "frame": {
+        "x": 224,
+        "y": 96,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 11",
+      "frame": {
+        "x": 336,
+        "y": 96,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 12",
+      "frame": {
+        "x": 448,
+        "y": 96,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 13",
+      "frame": {
+        "x": 560,
+        "y": 96,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 14",
+      "frame": {
+        "x": 672,
+        "y": 96,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 15",
+      "frame": {
+        "x": 784,
+        "y": 96,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 16",
+      "frame": {
+        "x": 0,
+        "y": 192,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 17",
+      "frame": {
+        "x": 112,
+        "y": 192,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 18",
+      "frame": {
+        "x": 224,
+        "y": 192,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 19",
+      "frame": {
+        "x": 336,
+        "y": 192,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 20",
+      "frame": {
+        "x": 448,
+        "y": 192,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 21",
+      "frame": {
+        "x": 560,
+        "y": 192,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 22",
+      "frame": {
+        "x": 672,
+        "y": 192,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 23",
+      "frame": {
+        "x": 784,
+        "y": 192,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 24",
+      "frame": {
+        "x": 0,
+        "y": 288,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 25",
+      "frame": {
+        "x": 112,
+        "y": 288,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 26",
+      "frame": {
+        "x": 224,
+        "y": 288,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 27",
+      "frame": {
+        "x": 336,
+        "y": 288,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 28",
+      "frame": {
+        "x": 448,
+        "y": 288,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 29",
+      "frame": {
+        "x": 560,
+        "y": 288,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 30",
+      "frame": {
+        "x": 672,
+        "y": 288,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 31",
+      "frame": {
+        "x": 784,
+        "y": 288,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 32",
+      "frame": {
+        "x": 0,
+        "y": 384,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 33",
+      "frame": {
+        "x": 112,
+        "y": 384,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 34",
+      "frame": {
+        "x": 224,
+        "y": 384,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 35",
+      "frame": {
+        "x": 336,
+        "y": 384,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 36",
+      "frame": {
+        "x": 448,
+        "y": 384,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 37",
+      "frame": {
+        "x": 560,
+        "y": 384,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 38",
+      "frame": {
+        "x": 672,
+        "y": 384,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 39",
+      "frame": {
+        "x": 784,
+        "y": 384,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 40",
+      "frame": {
+        "x": 0,
+        "y": 480,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 41",
+      "frame": {
+        "x": 112,
+        "y": 480,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 42",
+      "frame": {
+        "x": 224,
+        "y": 480,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 43",
+      "frame": {
+        "x": 336,
+        "y": 480,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 44",
+      "frame": {
+        "x": 448,
+        "y": 480,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 45",
+      "frame": {
+        "x": 560,
+        "y": 480,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 46",
+      "frame": {
+        "x": 672,
+        "y": 480,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 47",
+      "frame": {
+        "x": 784,
+        "y": 480,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 48",
+      "frame": {
+        "x": 0,
+        "y": 576,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 49",
+      "frame": {
+        "x": 112,
+        "y": 576,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 50",
+      "frame": {
+        "x": 224,
+        "y": 576,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 51",
+      "frame": {
+        "x": 336,
+        "y": 576,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 52",
+      "frame": {
+        "x": 448,
+        "y": 576,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 53",
+      "frame": {
+        "x": 560,
+        "y": 576,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 54",
+      "frame": {
+        "x": 672,
+        "y": 576,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 55",
+      "frame": {
+        "x": 784,
+        "y": 576,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 56",
+      "frame": {
+        "x": 0,
+        "y": 672,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 57",
+      "frame": {
+        "x": 112,
+        "y": 672,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 58",
+      "frame": {
+        "x": 224,
+        "y": 672,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 34
+    },
+    {
+      "filename": "festive-christmas-aura-v1-ce9565ea 59",
+      "frame": {
+        "x": 336,
+        "y": 672,
+        "w": 112,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 96
+      },
+      "duration": 33
+    }
+  ],
+  "meta": {
+    "app": "https://vfxsmith.com",
+    "version": "1",
+    "image": "festive-christmas-aura-v1-ce9565ea.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 896,
+      "h": 768
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "festive-christmas-aura",
+        "from": 0,
+        "to": 59,
+        "direction": "forward"
+      }
+    ],
+    "pixelfx": {
+      "id": "forge/706ad376-8df2-43d9-b585-c403be27ba0f/r3",
+      "name": "Festive Christmas Aura",
+      "fps": 30,
+      "loop": true,
+      "frames": 60,
+      "frameSize": [
+        112,
+        96
+      ],
+      "pivot": [
+        56,
+        82
+      ],
+      "columns": 8,
+      "options": {
+        "palette": [
+          "#0d1e36",
+          "#1a3c63",
+          "#2d6ea3",
+          "#4ea8de",
+          "#7fd4ff",
+          "#b8ecff",
+          "#e2f8ff",
+          "#ffffff"
+        ],
+        "seed": 12
+      },
+      "playbackSpeed": 1,
+      "artifact": {
+        "schema": 1,
+        "constraintReport": {
+          "passed": true,
+          "checks": [],
+          "issues": []
+        },
+        "id": "706ad376-8df2-43d9-b585-c403be27ba0f",
+        "revision": 3,
+        "name": "Festive Christmas Aura",
+        "size": [
+          112,
+          96
+        ],
+        "origin": [
+          56,
+          82
+        ],
+        "duration": 2,
+        "fps": 30,
+        "loop": true,
+        "frames": 60,
+        "columns": 8,
+        "width": 896,
+        "height": 768,
+        "options": {
+          "palette": [
+            "#0d1e36",
+            "#1a3c63",
+            "#2d6ea3",
+            "#4ea8de",
+            "#7fd4ff",
+            "#b8ecff",
+            "#e2f8ff",
+            "#ffffff"
+          ],
+          "gold": [
+            "#3b1d2a",
+            "#7a3a2c",
+            "#c4652e",
+            "#f0a040",
+            "#ffd25e",
+            "#fff0a0",
+            "#fffbe0",
+            "#ffffff"
+          ],
+          "crimson": [
+            "#2e0914",
+            "#661224",
+            "#a81c32",
+            "#db2b42",
+            "#ff5268",
+            "#ff94a1",
+            "#ffd4da",
+            "#ffffff"
+          ],
+          "emerald": [
+            "#0a261c",
+            "#124d34",
+            "#1b7d4e",
+            "#2db36b",
+            "#5ce08d",
+            "#a6f7bd",
+            "#deffe6",
+            "#ffffff"
+          ],
+          "seed": 12
+        },
+        "controls": {
+          "palette": {
+            "label": "Frost"
+          },
+          "gold": {
+            "label": "Gold"
+          },
+          "crimson": {
+            "label": "Crimson"
+          },
+          "emerald": {
+            "label": "Emerald"
+          }
+        },
+        "parts": [
+          "Frost Ground Seal",
+          "Festive Spiral Ribbons",
+          "Starlight Apex Crest",
+          "Drifting Snowflakes",
+          "Festive Light Motes"
+        ]
+      },
+      "source": "Original pixelfx code; effect.js is included in the export.",
+      "beatSeconds": []
+    }
+  }
+}
